@@ -1,0 +1,10 @@
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local operating-system files
+.DS_Store
+Thumbs.db
